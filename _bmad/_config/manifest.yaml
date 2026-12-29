@@ -1,0 +1,28 @@
+installation:
+  version: 6.2.0
+  installDate: 2026-12-29T12:01:51.252Z
+  lastUpdated: 2026-12-29T12:01:51.252Z
+modules:
+  - name: core
+    version: 6.2.0
+    installDate: 2026-12-29T12:01:50.966Z
+    lastUpdated: 2026-12-29T12:01:50.966Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+  - name: bmm
+    version: 6.2.0
+    installDate: 2026-12-29T12:01:49.543Z
+    lastUpdated: 2026-12-29T12:01:50.966Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+  - name: wds
+    version: 0.4.3
+    installDate: 2026-12-29T12:01:50.674Z
+    lastUpdated: 2026-12-29T12:01:51.252Z
+    source: external
+    npmPackage: bmad-method-wds-expansion
+    repoUrl: https://github.com/bmad-code-org/bmad-method-wds-expansion
+ides:
+  - github-copilot
